@@ -9,6 +9,7 @@
 		"resolveJsonModule": true,
 		"isolatedModules": true,
 		"noEmit": true,
+		"strictNullChecks": false,
 		"types": ["vite/client"]
 	},
 	"include": ["src"],

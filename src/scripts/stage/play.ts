@@ -1,4 +1,5 @@
 import { type Application, BitmapText, ColorLayer, Stage } from "melonjs";
+import { Player } from "../renderables/player";
 
 // the game itself: state.change(state.PLAY) shows it
 export default class PlayScreen extends Stage {
@@ -8,6 +9,7 @@ export default class PlayScreen extends Stage {
 		app.world.addChild(new ColorLayer("background", "#202020"), 0);
 
 		// a text, in the bitmap font loaded by manifest.ts
+		/*
 		app.world.addChild(
 			new BitmapText(app.viewport.width / 2, app.viewport.height / 2, {
 				font: "PressStart2P",
@@ -18,5 +20,8 @@ export default class PlayScreen extends Stage {
 			}),
 			1,
 		);
+		*/
+
+		app.world.addChild(new Player(app.viewport.width / 2, app.viewport.height / 2), 1);
 	}
 }
